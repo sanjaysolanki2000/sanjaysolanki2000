@@ -39,6 +39,15 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Knex.js](https://img.shields.io/badge/Knex.js_Migrations-E16426?style=for-the-badge)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Cron Jobs](https://img.shields.io/badge/Cron_Jobs-444444?style=for-the-badge)
+![Event Emitter](https://img.shields.io/badge/Event_Emitter-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![RBAC](https://img.shields.io/badge/Role--Based_Access-0A66C2?style=for-the-badge)
+![Firebase FCM](https://img.shields.io/badge/Firebase_Notifications_&_Emails-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ### 🥉 React Native
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
