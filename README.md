@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sanjay Solanki 👋</h1>
-<h3 align="center">Mobile Application Developer | Flutter • Node.js • React Native • React.js</h3>
+<h3 align="center">Software Developer | Flutter • Node.js • React Native • React.js</h3>
 
 <p align="center">
   📍 Bikaner, Rajasthan, India
@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-Mobile Application Developer with **3+ years** of experience building and shipping production apps for **Android, iOS and Web**. My primary focus is **Flutter**, backed by **Node.js** for end-to-end feature delivery, and I also work with **React Native** and **React.js**.
+Software Developer with **3+ years** of experience building and shipping production apps for **Android, iOS and Web**. I work across **Flutter**, **Node.js**, **React Native** and **React.js** for end-to-end feature delivery.
 
 - 📱 Shipped 10+ apps live on the Play Store & App Store
 - 💳 Payment integrations: Razorpay, Stripe, CCAvenue, Cashfree
@@ -27,13 +27,20 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 
 ## 🛠️ Tech Stack
 
-### 🥇 Primary: Flutter
+### Flutter
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![BLoC](https://img.shields.io/badge/flutter__bloc-1E88E5?style=for-the-badge&logo=flutter&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-0553B1?style=for-the-badge&logo=flutter&logoColor=white)
+![GoRouter](https://img.shields.io/badge/GoRouter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Deep Links](https://img.shields.io/badge/Deep_Links_/_Dynamic_Links-1E88E5?style=for-the-badge&logo=flutter&logoColor=white)
+![Secure Storage](https://img.shields.io/badge/flutter__secure__storage-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
+![Platform Channels](https://img.shields.io/badge/Platform_Channels-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![CustomPainter](https://img.shields.io/badge/CustomPainter-0553B1?style=for-the-badge&logo=flutter&logoColor=white)
+![Flutter DevTools](https://img.shields.io/badge/Flutter_DevTools-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
+![Localization](https://img.shields.io/badge/Localization_(i18n)-1E88E5?style=for-the-badge&logo=flutter&logoColor=white)
 
-### 🥈 Backend: Node.js
+### Node.js (Backend)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -49,7 +56,7 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 ![RBAC](https://img.shields.io/badge/Role--Based_Access-0A66C2?style=for-the-badge)
 ![Firebase FCM](https://img.shields.io/badge/Firebase_Notifications_&_Emails-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### 🥉 React Native
+### React Native
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Redux-Saga](https://img.shields.io/badge/Redux--Saga-999999?style=for-the-badge&logo=redux-saga&logoColor=white)
@@ -63,6 +70,7 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 
 ### 🧪 Testing
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![flutter_test](https://img.shields.io/badge/flutter__test-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ### ☁️ Cloud, DevOps & Tools
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
@@ -77,7 +85,7 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 
 ## 🏗️ Architecture & Design Patterns
 
-- **Architectural patterns:** MVC, MVVM
+- **Architectural patterns:** MVC, MVVM, Clean Architecture
 - **Project structure:** Feature-First (Feature-Based) Modular Architecture
 - **State management patterns:** BLoC (Flutter), Provider, Redux / Redux-Saga, MobX
 - **Design patterns:** Repository, Singleton, Observer, Dependency Injection
@@ -103,7 +111,7 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 
 ## 💼 Experience
 
-**Software Developer (Flutter & Node.js), ITech Solutions** *(Dec 2022 – Aug 2026)*
+**Software Developer, ITech Solutions** *(Dec 2022 – Aug 2026)*
 - Built and shipped 10+ cross-platform apps with Flutter and React Native
 - Integrated payment gateways, Socket.IO real-time features, Firebase and Google Maps
 - Built REST APIs with Node.js/Express and collaborated with a distributed team on Certinate
@@ -118,6 +126,6 @@ Mobile Application Developer with **3+ years** of experience building and shippi
 
 ## 📫 Let's Connect
 
-I'm a Mobile / Flutter / Full-Stack developer, available immediately.
+I'm a Software Developer, available immediately.
 
 📧 sanjaysolanki1619@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/sanjay-solanki-b41040250)
